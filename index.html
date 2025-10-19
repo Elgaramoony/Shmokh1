@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>شموخ المصباح الكهربائي - متجر الأدوات الكهربائية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="شموخ المصباح الكهربائي - متجر متخصص في الأدوات الكهربائية والإنارة بجودة عالية وأسعار منافسة. نوفر جميع احتياجاتك من لمبات، مفاتيح، أفياش وكبلات.">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💡</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary-color: #2c3e50;
+      --secondary-color: #e74c3c;
+      --accent-color: #f39c12;
+      --light-color: #ecf0f1;
+      --dark-color: #2c3e50;
+      --text-color: #333;
+      --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+    
+    * { 
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--text-color);
+      background-color: #f9f9f9;
+      scroll-behavior: smooth;
+    }
+    
+    /* Header Styles */
+    header {
+      background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    
+    .logo-icon {
+      font-size: 2.5rem;
+      margin-left: 15px;
+      color: var(--accent-color);
+    }
+    
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    
+    /* Navigation */
+    nav {
+      background-color: var(--dark-color);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: var(--shadow);
+    }
+    
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+    
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+    
+    .nav-links li {
+      position: relative;
+    }
+    
+    .nav-links a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      display: block;
+      transition: var(--transition);
+      font-weight: 500;
+    }
+    
+    .nav-links a:hover {
+      background-color: var(--secondary-color);
+    }
+    
+    .nav-links a i {
+      margin-left: 8px;
+    }
+    
+    .mobile-menu {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background-color: var(--secondary-color);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: var(--transition);
+      border: 2px solid var(--secondary-color);
+    }
+    
+    .cta-button:hover {
+      background-color: transparent;
+      color: var(--secondary-color);
+    }
+    
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: var(--primary-color);
+      position: relative;
+      padding-bottom: 15px;
+    }
+    
+    section h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 50%;
+      transform: translateX(50%);
+      width: 80px;
+      height: 3px;
+      background-color: var(--accent-color);
+    }
+    
+    /* Products */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    
+    .product {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: var(--transition);
+      position: relative;
+    }
+    
+    .product:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+    
+    .product-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background-color: var(--secondary-color);
+      color: white;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      z-index: 2;
+    }
+    
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    
+    .product:hover img {
+      transform: scale(1.05);
+    }
+    
+    .product-content {
+      padding: 15px;
+    }
+    
+    .product h3 {
+      margin-bottom: 10px;
+      color: var(--dark-color);
+    }
+    
+    .product p {
+      color: #666;
+      margin-bottom: 15px;
+      font-size: 0.9rem;
+    }
+    
+    .product-price {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 15px;
+    }
+    
+    .price {
+      font-weight: bold;
+      color: var(--secondary-color);
+      font-size: 1.2rem;
+    }
+    
+    .add-to-cart {
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .add-to-cart:hover {
+      background-color: var(--secondary-color);
+    }
+    
+    /* About Section */
+    .about {
+      background-color: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .about-features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    
+    .feature {
+      text-align: center;
+      padding: 20px;
+      border-radius: 8px;
+      background-color: var(--light-color);
+      transition: var(--transition);
+    }
+    
+    .feature:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+    }
+    
+    .feature i {
+      font-size: 2.5rem;
+      color: var(--accent-color);
+      margin-bottom: 15px;
+    }
+    
+    /* Testimonials */
+    .testimonials {
+      background-color: var(--light-color);
+      padding: 60px 20px;
+    }
+    
+    .testimonial-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    
+    .testimonial {
+      background-color: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    
+    .testimonial::before {
+      content: """;
+      font-size: 5rem;
+      color: var(--accent-color);
+      position: absolute;
+      top: -20px;
+      right: 10px;
+      opacity: 0.2;
+      font-family: Georgia, serif;
+    }
+    
+    .testimonial-text {
+      margin-bottom: 15px;
+      font-style: italic;
+    }
+    
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+    }
+    
+    .author-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: #ddd;
+      margin-left: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: var(--primary-color);
+    }
+    
+    .author-info h4 {
+      margin-bottom: 5px;
+    }
+    
+    .author-info p {
+      color: #666;
+      font-size: 0.9rem;
+    }
+    
+    /* FAQ Section */
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .faq-item {
+      margin-bottom: 15px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    
+    .faq-question {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 15px 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: var(--transition);
+    }
+    
+    .faq-question:hover {
+      background-color: var(--dark-color);
+    }
+    
+    .faq-answer {
+      background-color: white;
+      padding: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+    
+    .faq-answer.active {
+      padding: 20px;
+      max-height: 500px;
+    }
+    
+    /* Contact Section */
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    
+    .contact-info {
+      background-color: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    
+    .contact-item i {
+      font-size: 1.5rem;
+      color: var(--accent-color);
+      margin-left: 15px;
+      width: 30px;
+      text-align: center;
+    }
+    
+    .contact-form {
+      background-color: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+    
+    .form-group {
+      margin-bottom: 20px;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+    
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--accent-color);
+      box-shadow: 0 0 0 2px rgba(243, 156, 18, 0.2);
+    }
+    
+    .submit-btn {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: var(--transition);
+      width: 100%;
+    }
+    
+    .submit-btn:hover {
+      background-color: var(--secondary-color);
+    }
+    
+    /* Footer */
+    footer {
+      background-color: var(--dark-color);
+      color: white;
+      padding: 50px 20px 20px;
+    }
+    
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    
+    .footer-column h3 {
+      margin-bottom: 20px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+    
+    .footer-column h3::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 50px;
+      height: 2px;
+      background-color: var(--accent-color);
+    }
+    
+    .footer-links {
+      list-style: none;
+    }
+    
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    
+    .footer-links a {
+      color: #ddd;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    
+    .footer-links a:hover {
+      color: var(--accent-color);
+      padding-right: 5px;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      color: white;
+      transition: var(--transition);
+    }
+    
+    .social-links a:hover {
+      background-color: var(--accent-color);
+      transform: translateY(-5px);
+    }
+    
+    .copyright {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    
+    /* Back to Top Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      width: 50px;
+      height: 50px;
+      background-color: var(--secondary-color);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+      z-index: 999;
+    }
+    
+    .back-to-top.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      background-color: var(--primary-color);
+      transform: translateY(-5px);
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background-color: var(--dark-color);
+        flex-direction: column;
+        box-shadow: var(--shadow);
+      }
+      
+      .nav-links.active {
+        display: flex;
+      }
+      
+      .mobile-menu {
+        display: block;
+      }
+      
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      
+      section {
+        padding: 40px 15px;
+      }
+      
+      .hero {
+        padding: 80px 15px;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .logo {
+        flex-direction: column;
+      }
+      
+      .logo-icon {
+        margin-left: 0;
+        margin-bottom: 10px;
+      }
+      
+      .product-price {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      
+      .add-to-cart {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <i class="fas fa-lightbulb logo-icon"></i>
+        <div>
+          <h1>شموخ المصباح الكهربائي</h1>
+          <p>كل ما تحتاجه من أدوات كهربائية في مكان واحد</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="#home"><i class="fas fa-home"></i>الرئيسية</a></li>
+        <li><a href="#lights"><i class="fas fa-lightbulb"></i>الإنارة</a></li>
+        <li><a href="#switches"><i class="fas fa-toggle-on"></i>المفاتيح</a></li>
+        <li><a href="#sockets"><i class="fas fa-plug"></i>الأفياش</a></li>
+        <li><a href="#cables"><i class="fas fa-bolt"></i>الكبلات</a></li>
+        <li><a href="#about"><i class="fas fa-info-circle"></i>من نحن</a></li>
+        <li><a href="#contact"><i class="fas fa-envelope"></i>اتصل بنا</a></li>
+      </ul>
+      <button class="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>أفضل الحلول الكهربائية لمنزلك أو مشروعك</h2>
+      <p>نوفر لك أحدث المنتجات الكهربائية بجودة عالية وأسعار منافسة مع خدمة التوصيل لجميع أنحاء المملكة</p>
+      <a href="#products" class="cta-button">تصفح المنتجات</a>
+    </div>
+  </section>
+
+  <!-- Products Sections -->
+  <section id="lights">
+    <h2>منتجات الإنارة</h2>
+    <div class="gallery">
+      <div class="product">
+        <div class="product-badge">الأكثر مبيعاً</div>
+        <img src="https://images.unsplash.com/photo-1582719478173-6cdbb5f8f9b2" alt="لمبة LED">
+        <div class="product-content">
+          <h3>لمبة LED</h3>
+          <p>إضاءة قوية وموفرة للطاقة بعمر افتراضي طويل</p>
+          <div class="product-price">
+            <span class="price">25 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-badge">عرض خاص</div>
+        <img src="https://images.unsplash.com/photo-1603570419960-4f3b6e3f6f5e" alt="كشاف إنارة">
+        <div class="product-content">
+          <h3>كشاف إنارة</h3>
+          <p>مثالي للحدائق والممرات والاستخدام الخارجي</p>
+          <div class="product-price">
+            <span class="price">45 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1513506003903-7c5f6f4a8239" alt="ثريا أنيقة">
+        <div class="product-content">
+          <h3>ثريا أنيقة</h3>
+          <p>تصميم عصري يضيف لمسة جمالية لديكور منزلك</p>
+          <div class="product-price">
+            <span class="price">120 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="switches">
+    <h2>المفاتيح الكهربائية</h2>
+    <div class="gallery">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1616627989393-3b9f7e3f2a3e" alt="مفتاح جداري">
+        <div class="product-content">
+          <h3>مفتاح جداري</h3>
+          <p>تصميم أنيق وعالي الجودة مع ضمان 5 سنوات</p>
+          <div class="product-price">
+            <span class="price">15 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07" alt="مفتاح ذكي">
+        <div class="product-content">
+          <h3>مفتاح ذكي</h3>
+          <p>يتحكم بالإضاءة عن بعد عبر التطبيق أو الأوامر الصوتية</p>
+          <div class="product-price">
+            <span class="price">85 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sockets">
+    <h2>الأفياش</h2>
+    <div class="gallery">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1582719478250-9b9f7e3f2a3e" alt="فيش ثلاثي">
+        <div class="product-content">
+          <h3>فيش ثلاثي</h3>
+          <p>مناسب لجميع الأجهزة المنزلية مع حماية من زيادة التيار</p>
+          <div class="product-price">
+            <span class="price">20 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13" alt="فيش USB">
+        <div class="product-content">
+          <h3>فيش USB</h3>
+          <p>مزود بمنافذ USB لشحن الأجهزة الإلكترونية مباشرة</p>
+          <div class="product-price">
+            <span class="price">35 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cables">
+    <h2>الكبلات والأسلاك</h2>
+    <div class="gallery">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1582719478230-9b9f7e3f2a3e" alt="كابل كهربائي">
+        <div class="product-content">
+          <h3>كابل كهربائي</h3>
+          <p>عازل وآمن للاستخدام المنزلي مع شهادة الجودة</p>
+          <div class="product-price">
+            <span class="price">12 ر.س/متر</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1579118541979-6bfe38ce8c44" alt="أسلاك تمديد">
+        <div class="product-content">
+          <h3>أسلاك تمديد</h3>
+          <p>ملائم للاستخدام في الأماكن المختلفة مع مقابس متعددة</p>
+          <div class="product-price">
+            <span class="price">30 ر.س</span>
+            <button class="add-to-cart">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>من نحن</h2>
+    <div class="about">
+      <p>نحن في <strong>شموخ المصباح الكهربائي</strong> نقدم أفضل المنتجات الكهربائية من إنارة، مفاتيح، أفياش وكبلات بجودة عالية وأسعار منافسة. نهدف إلى تلبية احتياجات عملائنا بأحدث التقنيات وأفضل الخدمات.</p>
+      
+      <p>تأسس متجرنا عام 2010، ومنذ ذلك الحين ونحن نعمل على توفير منتجات كهربائية آمنة وموثوقة تلبي أعلى معايير الجودة. فريقنا من المهندسين والفنيين المؤهلين يساعدك في اختيار المنتجات المناسبة لمشاريعك.</p>
+      
+      <div class="about-features">
+        <div class="feature">
+          <i class="fas fa-award"></i>
+          <h3>جودة عالية</h3>
+          <p>منتجاتنا معتمدة ومطابقة للمواصفات القياسية</p>
+        </div>
+        <div class="feature">
+          <i class="fas fa-shipping-fast"></i>
+          <h3>توصيل سريع</h3>
+          <p>خدمة التوصيل لجميع أنحاء المملكة خلال 24-48 ساعة</p>
+        </div>
+        <div class="feature">
+          <i class="fas fa-headset"></i>
+          <h3>دعم فني</h3>
+          <p>فريق دعم فني متاح للاستشارات والاستفسارات</p>
+        </div>
+        <div class="feature">
+          <i class="fas fa-shield-alt"></i>
+          <h3>ضمان المنتجات</h3>
+          <p>جميع منتجاتنا مضمونة وتأتي بضمان يصل إلى 5 سنوات</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h2>آراء عملائنا</h2>
+    <div class="testimonial-container">
+      <div class="testimonial">
+        <div class="testimonial-text">
+          "تعاملت مع متجر شموخ المصباح لشراء جميع مستلزمات منزلي الكهربائية، وكانت تجربة رائعة من حيث جودة المنتجات والخدمة المميزة."
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">م</div>
+          <div class="author-info">
+            <h4>محمد السليم</h4>
+            <p>عميل منذ 2021</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial-text">
+          "أنصح الجميع بالتعامل مع هذا المتجر، المنتجات أصلية والخدمة ممتازة والتوصيل سريع. شكراً لفريق شموخ المصباح."
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">ف</div>
+          <div class="author-info">
+            <h4>فاطمة العتيبي</h4>
+            <p>مهندسة ديكور</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial-text">
+          "اشتريت لمبات LED لمشروعي التجاري، والنتيجة كانت مبهرة من حيث الجودة وتوفير الطاقة. سأستمر بالتعامل معهم."
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">خ</div>
+          <div class="author-info">
+            <h4>خالد الحربي</h4>
+            <p>مقاول</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq">
+    <h2>الأسئلة الشائعة</h2>
+    <div class="faq-container">
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل تقدمون خدمة التوصيل؟</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>نعم، نقدم خدمة التوصيل لجميع أنحاء المملكة. التوصيل مجاني للطلبات التي تزيد عن 200 ريال، وبسعر رمزي للطلبات الأقل من ذلك.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>ما هي مدة الضمان على المنتجات؟</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>تختلف مدة الضمان حسب نوع المنتج. لمبات LED تأتي بضمان 3 سنوات، والمفاتيح والأفياش بضمان 5 سنوات، والكبلات بضمان مدى الحياة.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل يمكنني استبدال أو إرجاع المنتج؟</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>نعم، يمكنك استبدال أو إرجاع المنتج خلال 14 يومًا من تاريخ الشراء بشرط أن يكون بحالته الأصلية وغير مستخدم.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل تقدمون استشارات فنية؟</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+          <p>نعم، فريق الدعم الفني لدينا متاح للاستشارات مجانًا. يمكنك التواصل معنا عبر الهاتف أو الواتساب أو زيارة معرضنا.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>اتصل بنا</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>معلومات التواصل</h3>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>العنوان</h4>
+            <p>الرياض، حي العليا، شارع الملك فهد</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h4>الهاتف</h4>
+            <p>+966 11 123 4567</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>البريد الإلكتروني</h4>
+            <p>info@shamokh-lamp.com</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h4>ساعات العمل</h4>
+            <p>السبت - الخميس: 9 ص - 9 م<br>الجمعة: 4 م - 9 م</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>أرسل رسالة</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+          <div class="form-group">
+            <label for="subject">الموضوع</label>
+            <select id="subject" name="subject">
+              <option value="استفسار">استفسار عام</option>
+              <option value="منتج">استفسار عن منتج</option>
+              <option value="شكوى">شكوى أو اقتراح</option>
+              <option value="تعاون">فرص تعاون</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">إرسال الرسالة</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>شموخ المصباح</h3>
+        <p>متجر متخصص في الأدوات الكهربائية والإنارة، نقدم منتجات عالية الجودة بأسعار منافسة مع خدمة عملاء متميزة.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>روابط سريعة</h3>
+        <ul class="footer-links">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#lights">الإنارة</a></li>
+          <li><a href="#switches">المفاتيح</a></li>
+          <li><a href="#sockets">الأفياش</a></li>
+          <li><a href="#cables">الكبلات</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>خدماتنا</h3>
+        <ul class="footer-links">
+          <li><a href="#">التوصيل السريع</a></li>
+          <li><a href="#">التركيب والضمان</a></li>
+          <li><a href="#">الاستشارات الفنية</a></li>
+          <li><a href="#">خدمة ما بعد البيع</a></li>
+          <li><a href="#">المساعدة الفورية</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>معلومات الاتصال</h3>
+        <ul class="footer-links">
+          <li><i class="fas fa-map-marker-alt"></i> الرياض، حي العليا</li>
+          <li><i class="fas fa-phone"></i> +966 11 123 4567</li>
+          <li><i class="fas fa-envelope"></i> info@shamokh-lamp.com</li>
+          <li><i class="fas fa-clock"></i> السبت - الخميس: 9ص - 9م</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>جميع الحقوق محفوظة &copy; 2023 شموخ المصباح الكهربائي</p>
+      <p>هذا الموقع تحت الاختبار والتجربة</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <script>
+    // Mobile Menu Toggle
+    document.querySelector('.mobile-menu').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('active');
+    });
+    
+    // FAQ Accordion
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    
+    faqQuestions.forEach(question => {
+      question.addEventListener('click', () => {
+        const answer = question.nextElementSibling;
+        const isActive = answer.classList.contains('active');
+        
+        // Close all answers
+        document.querySelectorAll('.faq-answer').forEach(ans => {
+          ans.classList.remove('active');
+        });
+        
+        // If the clicked question wasn't active, open it
+        if (!isActive) {
+          answer.classList.add('active');
+        }
+      });
+    });
+    
+    // Back to Top Button
+    const backToTopButton = document.querySelector('.back-to-top');
+    
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('active');
+      } else {
+        backToTopButton.classList.remove('active');
+      }
+    });
+    
+    // Form Submission
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('شكراً لك! تم استلام رسالتك وسنتواصل معك قريباً.');
+      this.reset();
+    });
+    
+    // Add to Cart Functionality
+    const addToCartButtons = document.querySelectorAll('.add-to-cart');
+    
+    addToCartButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        const product = this.closest('.product');
+        const productName = product.querySelector('h3').textContent;
+        alert(`تم إضافة ${productName} إلى سلة التسوق`);
+        
+        // Here you would normally add the product to a cart array or object
+        // For demonstration, we're just showing an alert
+      });
+    });
+    
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+          
+          // Close mobile menu if open
+          document.querySelector('.nav-links').classList.remove('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
